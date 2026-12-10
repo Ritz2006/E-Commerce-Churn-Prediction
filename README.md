@@ -164,13 +164,4 @@ streamlit run app.py
 
 The interactive dashboard will open in your default web browser.
 
-## Future Enhancements
-- Hyperparameter tuning and model optimization.
-- Explainable AI using SHAP.
-- Advanced customer segmentation.
-- Churn risk categorization.
-- Personalized customer retention recommendations.
-- Cloud-based application deployment.
----
-
 **If you find this project interesting, feel free to explore the repository!**
